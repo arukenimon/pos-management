@@ -1,0 +1,73 @@
+{
+  "name": "programatic-demo",
+  "version": "1.0.0",
+  "description": "Programmatic product demo videos: Playwright records a real flow, Remotion adds Screen Studio-style camera, cursor and studio framing.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashrafchowdury/programatic-demo.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/bundler": "4.0.506",
+    "@remotion/cli": "4.0.506",
+    "@remotion/media": "4.0.506",
+    "@remotion/motion-blur": "4.0.506",
+    "@remotion/renderer": "4.0.506",
+    "dotenv": "^17.4.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.506"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.506",
+    "@types/node": "^26.1.2",
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "eslint": "9.19.0",
+    "playwright": "^1.62.1",
+    "prettier": "3.8.1",
+    "tsx": "^4.23.8",
+    "typescript": "5.9.3",
+    "zod": "4.4.3"
+  },
+  "scripts": {
+    "studio": "remotion studio",
+    "record": "tsx scripts/record-demo.ts",
+    "capture:session": "tsx scripts/capture-session.ts",
+    "record:live": "tsx scripts/record-live.ts",
+    "record:batch": "tsx scripts/record-batch.ts",
+    "convert": "tsx scripts/convert.ts",
+    "analyze": "tsx scripts/analyze.ts",
+    "render": "tsx scripts/render.ts",
+    "backdrop": "tsx scripts/make-backdrop.ts",
+    "shot": "tsx scripts/shoot-still.ts",
+    "render:still": "tsx scripts/render-still.ts",
+    "still": "tsx scripts/still.ts",
+    "intro": "tsx scripts/intro.ts",
+    "reel": "tsx scripts/reel.ts",
+    "brief": "tsx scripts/brief.ts",
+    "launch": "tsx scripts/launch.ts",
+    "brief:golden": "tsx scripts/brief-golden.ts",
+    "clip": "tsx scripts/clip.ts",
+    "clip:smoke": "tsx scripts/clip.ts smoke",
+    "clip:google": "tsx scripts/clip.ts google-search",
+    "clip:skillsmp": "tsx scripts/clip.ts skillsmp-search",
+    "actions:check": "tsx scripts/actions-check.ts",
+    "test": "tsx --test src/lib/*.test.ts scripts/lib/*.test.ts",
+    "lint": "eslint src scripts flows shots actions surfaces && tsc"
+  },
+  "keywords": [
+    "remotion",
+    "playwright",
+    "product-demo",
+    "screen-recording",
+    "video",
+    "screencast",
+    "devrel",
+    "documentation"
+  ],
+  "homepage": "https://github.com/ashrafchowdury/programatic-demo#readme",
+  "bugs": {
+    "url": "https://github.com/ashrafchowdury/programatic-demo/issues"
+  }
+}
